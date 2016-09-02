@@ -1,6 +1,8 @@
 # Overview
 Many enterprises use [Zabbix](https://www.zabbix.com) as a monitoring tool. When moving services to the [Google Cloud Platform](https://cloud.google.com) it is handy to integrate some of the critical metrics of GCP directly into Zabbix. This article describes how to achieve that.
 
+Slides: http://www.slideshare.net/maxkuzkin/google-cloud-platform-monitoring-with-zabbix
+
 # Zabbix
 Zabbix is an open source distributed monitoring solution, which could at high-level be visualized with the following diagram:
 [[img/zabbix-overview.png]]
