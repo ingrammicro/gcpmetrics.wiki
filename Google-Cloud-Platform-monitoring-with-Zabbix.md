@@ -19,3 +19,9 @@ Where:
 The simplest way to extend Zabbix is called "External Checks", which is, basically, a script that Zabbix launches and expects a value to be returned in stdout. And example of external check configuration is shown below:
 
 [[img/zabbix-external-checks-configuration.png]]
+
+# Google Cloud Monitoring
+
+Google Cloud Platform has Stackdriver monitoring service. It provides powerful monitoring, logging, and diagnostics. For the purposes of integration with Zabbix we're mostly interested in its API as shown in the following diagram:
+
+[[img/gcp-monitoring-overview.png]]
