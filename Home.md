@@ -2,4 +2,4 @@ The [Google Cloud Monitoring API](https://cloud.google.com/monitoring/api/v3/) g
 
 [gcpmetrics](https://github.com/odin-public/gcpmetrics) tool is simple command line wrapper to query Google Monitoring API v3. This is handy when you need to integrate some of the counters with systems like [Zabbix](http://www.zabbix.com).
 
-For an example of how to use gcpmetrics for integration of Zabbix with Google Cloud Platform, please refer to the [[following article|Google Cloud Platform monitoring with Zabbix]].
+For an example of how to use gcpmetrics for integration of Zabbix with Google Cloud Platform, please refer to the [[Google Cloud Platform monitoring with Zabbix]] article.
