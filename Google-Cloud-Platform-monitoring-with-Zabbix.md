@@ -42,12 +42,12 @@ Follow these steps to configure tracking of HTTP 5xx response statuses (server e
 
 Default installation of Zabbix is configured to terminate all scripts in 3 seconds. Google Monitoring API may take 5-10+ seconds to respond, depends on the actual query. We suggest to set Zabbix Timeout to 30 seconds
 
-`### Option: Timeout
-#       Specifies how long we wait for agent, SNMP device or external check (in seconds).
-#
-# Mandatory: no
-# Range: 1-30
-# Default:
-# Timeout=3
-
-Timeout=30`
+`### Option: Timeout`
+`#       Specifies how long we wait for agent, SNMP device or external check (in seconds).`
+`#`
+`# Mandatory: no`
+`# Range: 1-30`
+`# Default:`
+`# Timeout=3`
+`
+`Timeout=30`
