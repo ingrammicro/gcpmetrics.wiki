@@ -44,7 +44,8 @@ Default installation of Zabbix is configured to terminate all scripts in 3 secon
 
 ```
 ### Option: Timeout
-#       Specifies how long we wait for agent, SNMP device or external check (in seconds).
+#       Specifies how long we wait for agent,
+#       SNMP device or external check (in seconds).
 #
 # Mandatory: no
 # Range: 1-30
