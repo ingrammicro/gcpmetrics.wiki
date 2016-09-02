@@ -13,3 +13,9 @@ Where:
   * Examples: system.cpu.load[all,avg5], system.cpu.num[online], script[echo,hello,world], net.tcp.service[http] …
 3. **Key** is a type of Item that can be gathered from the Host.
   * Examples: system.cpu.load[<cpu>,<mode>], system.cpu.num[<type>], script[<parameter1>,<parameter2>,...], net.tcp.service[<service>,<ip>,<port>] …
+
+## Zabbix Extensibility
+
+The simplest way to extend Zabbix is called "External Checks", which is, basically, a script that Zabbix launches and expects a value to be returned in stdout. And example of external check configuration is shown below:
+
+[[img/zabbix-external-checks-configuration.png]]
