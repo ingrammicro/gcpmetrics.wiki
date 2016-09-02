@@ -130,3 +130,19 @@ gcpmetrics --config /usr/lib/zabbix/externalscripts/gcp/config.yaml --preset htt
 ```
 
 Note: 2 scripts are needed only for learning purposes, to show both Absolute and Delta behavior of Zabbix (because it doesn’t allow 2 items to refer to the same script).
+
+### 7. Create items
+
+Now create 2 Zabbix items that would correspond to the scripts that we've just created:
+
+[[img/zabbix-2-items.png]]
+
+### 8. Create graph
+
+With items created you can now visualize them by creating new graph as shown below
+
+[[img/zabbix-graph-2-items.png]]
+
+and after some period of time (if you service actually generates 5xx statuses in that period of time) you will see something similar to this:
+
+[[img/zabbix-graph-2-items-view.png]]
