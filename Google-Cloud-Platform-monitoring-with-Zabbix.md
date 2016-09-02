@@ -54,3 +54,16 @@ Default installation of Zabbix is configured to terminate all scripts in 3 secon
 
 Timeout=30
 ```
+
+### 2. Install gcpmetrics
+
+```
+$ pip install --upgrade gcpmetrics
+[...]
+```
+
+And verify that installation was successful:
+
+```
+$ gcpmetrics --version
+```
