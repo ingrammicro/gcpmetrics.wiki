@@ -32,4 +32,22 @@ The simplest way to integrate Zabbix with Google Cloud Platform for monitoring p
 
 [[img/zabbix-with-gcp-monitoring.png]]
 
-Where Zabbix external check calls the **gcpmetrics** utility to gather data returned by Google Cloud Monitoring API.
+Where Zabbix external check calls the **[gcpmetrics](https://github.com/odin-public/gcpmetrics)** utility to gather data returned by Google Cloud Monitoring API.
+
+## Configuration Guide
+
+Follow these steps to configure tracking of HTTP 5xx response statuses (server errors) of Google Cloud Platform Monitoring API in Zabbix.
+
+### 1. Configure Timeouts of Zabbix
+
+Default installation of Zabbix is configured to terminate all scripts in 3 seconds. Google Monitoring API may take 5-10+ seconds to respond, depends on the actual query. We suggest to set Zabbix Timeout to 30 seconds
+
+`### Option: Timeout
+#       Specifies how long we wait for agent, SNMP device or external check (in seconds).
+#
+# Mandatory: no
+# Range: 1-30
+# Default:
+# Timeout=3
+
+Timeout=30`
