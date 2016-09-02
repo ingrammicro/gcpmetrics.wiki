@@ -25,3 +25,11 @@ The simplest way to extend Zabbix is called "External Checks", which is, basical
 Google Cloud Platform has Stackdriver monitoring service. It provides powerful monitoring, logging, and diagnostics. For the purposes of integration with Zabbix we're mostly interested in its API as shown in the following diagram:
 
 [[img/gcp-monitoring-overview.png]]
+
+# Zabbix + Google Cloud Platform
+
+The simplest way to integrate Zabbix with Google Cloud Platform for monitoring purposes could be visualized as:
+
+[[img/zabbix-with-gcp-monitoring.png]]
+
+Where Zabbix external check calls the **gcpmetrics** utility to gather data returned by Google Cloud Monitoring API.
