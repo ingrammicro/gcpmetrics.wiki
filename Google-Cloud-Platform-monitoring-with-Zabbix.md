@@ -94,3 +94,18 @@ Creating configuration file: ./gcp/config.yaml
 Creating key file: ./gcp/keyfile.json
 Configuration created, use --config ./gcp/config.yaml to reference it.
 ```
+
+### 4. Edit config.yaml and keyfile.json
+
+Replace project and service with your Google Cloud Platform identifiers:
+
+```
+keyfile: ./keyfile.json
+project: {my-unique-project-id} // REPLACE WITH YOUR ID
+service: {default} // REPLACE WITH YOUR ID
+
+[...]
+```
+
+### 5. Update keyfile.json
+
