@@ -67,3 +67,30 @@ And verify that installation was successful:
 ```
 $ gcpmetrics --version
 ```
+
+### 3. Configure ExternalScripts
+
+Location of the ExternalScripts folder is defined in the configuration file, like:
+
+```
+### Option: ExternalScripts
+#       Full path to location of external scripts.
+#       Default depends on compilation options.
+#
+# Mandatory: no
+# Default:
+# ExternalScripts=${datadir}/zabbix/externalscripts
+
+ExternalScripts=/usr/lib/zabbix/externalscripts
+```
+
+Switch to that location and initialize gcpmetrics configuration:
+
+```
+$ cd /usr/lib/zabbix/externalscripts
+$ gcpmetrics --init-config ./gcp
+Creating folder: ./gcp
+Creating configuration file: ./gcp/config.yaml
+Creating key file: ./gcp/keyfile.json
+Configuration created, use --config ./gcp/config.yaml to reference it.
+```
