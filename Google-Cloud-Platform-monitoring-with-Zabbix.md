@@ -109,3 +109,24 @@ service: {default} // REPLACE WITH YOUR ID
 
 ### 5. Update keyfile.json
 
+Download your GCP service account keyfile as shown below:
+
+[[img/gcp-keyfile-json.png]]
+
+### 6. Create scripts
+
+Create 2 scripts in the ExternalScripts folder:
+
+```
+$ cd /usr/lib/zabbix/externalscripts
+$ touch ./tm-http5xx-absolute.sh
+$ touch ./tm-http5xx-relative.sh
+```
+
+Fill both of them with the following content:
+```
+#!/usr/bin/env sh
+gcpmetrics --config /usr/lib/zabbix/externalscripts/gcp/config.yaml --preset http_response_5xx_sum
+```
+
+Note: 2 scripts are needed only for learning purposes, to show both Absolute and Delta behavior of Zabbix (because it doesn’t allow 2 items to refer to the same script).
